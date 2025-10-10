@@ -1,0 +1,8 @@
+Diseñar una aplicación, en equipos de 3 estudiantes, que permita graficar el espectro de al menos 3 señales de radio.
+Requerimientos
+Al inicio se indica o selecciona el numero de señales, entre una y 3 o más,  y sus características de potencia, Bw y Fc
+El piso de ruido se debe calcular a partir de datos de Bw y temperatura, si no se tomó este dato la aplicación-software tomará el nivel de ruido por defecto en  -110 dBm   y 300°K
+Se puede usar cualquier lenguaje de programación, debe funcionar en un PC o en un móvil. 
+La aplicación debe funcionar por si sola sin requerir software de desarrollo complementario. Debe ser un ejecutable en cualquier sistema operativo que se presente, la instalación no debe tomar más de 3 minutos.
+Se valorara la calidad del grafico y funcionalidades adicionales que faciliten medición o verificación de parámetros. 
+
