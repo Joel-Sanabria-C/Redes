@@ -12,4 +12,5 @@ if __name__ == "__main__":
     main()
 
 
+
 #en la terminal del proyecto inslar PyQt6 con este comando:   pip install PyQt6
